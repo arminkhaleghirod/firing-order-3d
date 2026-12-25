@@ -1,5 +1,7 @@
 # Firing Order 3D
 
+### [Play it in your browser](https://arminkhaleghirod.github.io/firing-order-3d/)
+
 ![A turbocharged straight-six on the dyno, exhaust manifold glowing](docs/dyno.jpg)
 
 ## What is this?
@@ -16,7 +18,9 @@ It started from [Firing Order](https://github.com/Meenic/firing-order) by Meenic
 
 ## How do I run it?
 
-You need [Node.js](https://nodejs.org) 20 or newer and a recent browser. There are no packages to install.
+The quickest way is to [play it online](https://arminkhaleghirod.github.io/firing-order-3d/). Use a computer with a keyboard, and turn your sound on.
+
+To run it on your own machine, you need [Node.js](https://nodejs.org) 20 or newer and a recent browser. There are no packages to install.
 
 ```sh
 git clone https://github.com/arminkhaleghirod/firing-order-3d
