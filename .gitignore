@@ -1,0 +1,11 @@
+.claude/
+node_modules/
+.zig-cache/
+zig-cache/
+zig-out/
+*.log
+.DS_Store
+Thumbs.db
+
+# demo video and drafts, kept out of the repository
+/demo/

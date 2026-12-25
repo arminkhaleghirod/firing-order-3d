@@ -1,0 +1,16 @@
+{
+  "type": "module",
+  "name": "firing-order-3d",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Build an engine from real parts in 3D, hear it, tune it, and find out what breaks first.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "build": "node tools/build-sim.mjs",
+    "test": "node test/run.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
